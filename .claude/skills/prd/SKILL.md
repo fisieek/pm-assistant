@@ -11,11 +11,11 @@ Posiadanie rozbudowanego opisu produktu, który stanowi podstawę dla wszystkich
 
 ## Zadanie
 
-1. Przeanalizuj pliki w folderze /projects/{nazwa-projektu}/context/docs
+1. Przeanalizuj pliki w folderze /projects/{nazwa-projektu}/context/docs — zacznij od profilu w `context.md`. Jeśli istnieją, użyj: `market.md` i `competitors.md` (sekcja 2), `business-model.md` (model biznesowy), `users.md` (sekcja 3), `story-map-*.md` (sekcja 4), `compliance.md` (sekcja 6), `metrics.md` (sekcja 7), `raid.md` i `decisions.md` (sekcja 8). Brakuje któregoś — zaznacz `TBD` i wskaż skill, który go uzupełni.
 2. Przeanalizuj (jeśli istnieje) kod produktu w folderze /projects/{nazwa-projektu}/code
 3. Nic nie wymyślaj samemu - wypełnij szablon bazując na danych. Jeśli nie masz wystarczających zadaj pytania użytkownikowi prowadzące do uzupełnienia pliku. 
 4. Brak informacji użytkownika na wybrane pytania NIE jest blockerem do powstania dokumentu. Zaznacz jakich informacji brakuje i że należy je uzupełnić później (poprzez "TBD"). 
-5. Utwórz plik w folderze /projects/{nazwa-projektu}/context/docs/prd.md. Jeśli plik już istnieje, zapytaj, czy go nadpisać, czy utworzyć nowy (np. `prd-v2.md`). 
+5. Utwórz plik `projects/{nazwa-projektu}/context/docs/prd.md`. Jeśli plik już istnieje — nie twórz `prd-v2.md` (inne skille czytają tylko `prd.md`). Pokaż listę zmian, po zgodzie zaktualizuj plik w miejscu i dopisz wiersz w „Historii zmian”; przy dużej przebudowie zaproponuj kopię poprzedniej wersji w `docs/archive/` (`.claude/shared/docs-conventions.md`). 
 6. Bądź maksymalnie precyzyjny. To jest plik informacyjny, nie potrzebuje długich tłumaczeń, a konkretne dane pisane w punktach i krótkich zdaniach. 
 
 ## Struktura    
@@ -51,6 +51,7 @@ Posiadanie rozbudowanego opisu produktu, który stanowi podstawę dla wszystkich
 
    **6. Wymagania niefunkcjonalne i ograniczenia**
    - Regulacje (np. RODO, branżowe), bezpieczeństwo, integracje z systemami zewnętrznymi, platformy, języki, dostępność. 
+   - SEO — jeśli produkt ma publiczne strony (`strona_publiczna: tak`): wymagania z `.claude/shared/seo-principles.md` istotne dla tej wersji (renderowanie, URL-e, wersje językowe, przekierowania). 
    - Ograniczenia czasowe, budżetowe i techniczne. 
 
    **7. Metryki sukcesu**
@@ -59,3 +60,7 @@ Posiadanie rozbudowanego opisu produktu, który stanowi podstawę dla wszystkich
    **8. Otwarte pytania i ryzyka**
    - Lista pytań bez odpowiedzi: kto ma odpowiedzieć, do kiedy. 
    - Główne ryzyka projektu i ich wpływ na zakres. 
+
+## Na koniec
+
+Jeśli dokumentacja projektu jest publikowana w Confluence lub Notion (pole `dokumentacja` w profilu) — zaproponuj publikację przez `docs-sync`.

@@ -9,6 +9,8 @@ Posiadanie jasnych mocnych i słabych stron produktu, a także jego szans i zagr
 
 ### Zadanie
 Przeanalizować dostępne materiały w dokumentacji projektu, a także, jeśli istnieje, kod aplikacji i przygotować analizę SWOT opierając się na załączonym szablonie. Zapoznaj się z kontekstem projektu, PRD, materiałami z warsztatów i wszelkimi notatkami oraz transkrypcjami rozmów z interesariuszami. Utwórz dokument w przestrzeni projektu w folderze `context/docs/swot.md`. Jeśli plik już istnieje, zapytaj, czy go zaktualizować. Każdy punkt powinien wynikać z materiałów lub kodu — jeśli coś jest Twoim domysłem, oznacz to wprost. 
+
+Szanse i zagrożenia opieraj przede wszystkim na `market.md` (trendy, regulacje) i `competitors.md` (konkurencja, białe plamy), a regulacje — na `compliance.md`, jeśli istnieją. Jeśli ich brakuje, zaproponuj najpierw `market-research` i `competitors` — bez nich ta część SWOT opiera się tylko na deklaracjach klienta i trzeba to w dokumencie zaznaczyć. 
 ## Struktura dokumentu  
 
 1. Mocne strony 

@@ -1,3 +1,28 @@
+---
+projekt: smartportfel-web
+klient: produkt własny
+branza: fintech
+podbranza: finanse osobiste
+model: B2C
+kupujacy: użytkownik końcowy (aplikacja darmowa)
+uzytkownik_glowny: osoba w Polsce zarządzająca finansami osobistymi i domowymi
+problem_glowny: finanse rozproszone między bankami, brokerami, PPK i arkuszami
+rynki: [PL]
+jezyki: [pl]
+typ_produktu: web
+etap: growth
+cel_biznesowy: jedno miejsce na wszystkie finanse osobiste użytkownika w Polsce
+north_star: TBD
+monetyzacja: brak — darmowa, open source (MIT), AI na kluczu użytkownika (BYOK)
+regulacje: [RODO]
+strona_publiczna: tak
+url: https://smartportfel.app
+backlog: TBD
+dokumentacja: TBD
+analityka: TBD
+zaktualizowano: 2026-11-25
+---
+
 # Kontekst: smartportfel-web
 
 > ℹ️ Projekt przykładowy. To realna aplikacja open source (kod publiczny na GitHubie), ale opis poniżej pochodzi z repozytorium i README, **nie zawiera danych biznesowych** (metryk, przychodów, liczby użytkowników). Pola bez danych są oznaczone `TBD`.

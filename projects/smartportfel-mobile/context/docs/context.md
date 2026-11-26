@@ -1,3 +1,28 @@
+---
+projekt: smartportfel-mobile
+klient: produkt własny
+branza: fintech
+podbranza: finanse osobiste
+model: B2C
+kupujacy: użytkownik końcowy (aplikacja darmowa)
+uzytkownik_glowny: użytkownik SmartPortfela dodający wydatki w biegu, z telefonu
+problem_glowny: wydatki powstają poza domem, a wpis w aplikacji webowej odkłada się na później
+rynki: [PL]
+jezyki: [pl]
+typ_produktu: mobile
+etap: MVP
+cel_biznesowy: TBD
+north_star: TBD
+monetyzacja: brak — open source (MIT)
+regulacje: [RODO]
+strona_publiczna: nie
+url: TBD
+backlog: TBD
+dokumentacja: TBD
+analityka: TBD
+zaktualizowano: 2026-11-25
+---
+
 # Kontekst: smartportfel-mobile
 
 > ℹ️ Projekt przykładowy. To realna aplikacja open source (kod publiczny na GitHubie). Opis pochodzi z repozytorium i README, **bez danych biznesowych**. Pola bez danych są oznaczone `TBD`.

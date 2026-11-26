@@ -9,6 +9,9 @@
 projects/*/code/*
 !projects/*/code/sample.md
 
+# Prototypy (skill prototype) — lokalne kopie repo klienta na gałęziach prototype/*. NIGDY nie commituj.
+projects/*/prototypes/
+
 # Obsidian — stan lokalny (otwarte zakładki, wtyczki), tworzy się przy otwarciu vaulta
 .obsidian/
 
