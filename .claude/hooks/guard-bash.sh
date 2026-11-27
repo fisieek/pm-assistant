@@ -26,6 +26,44 @@ extract() { # $1 = klucz JSON o wartości tekstowej
 cmd="$(extract command)"
 cwd="$(extract cwd)"
 [ -z "$cmd" ] && cmd="$input"
+
+# Treść heredoca z cytowanym ogranicznikiem (<<'EOF', <<"EOF", <<\EOF) podanego do `cat` / `tee`
+# (także `$(cat <<'EOF' … EOF)`) to zwykły tekst: bash go nie wykonuje ani nie rozwija.
+# Zastępujemy ją znakiem Q, żeby ścieżka albo słowo z treści zapisywanego pliku nie blokowały komendy.
+# Linia z << zostaje (cel przekierowania nadal jest sprawdzany). Treść zostaje, gdy ogranicznik
+# jest bez cudzysłowu (działa $(…)), gdy w linii jest potok (`cat <<'EOF' | sh`) albo inny
+# odbiorca niż cat / tee (np. `bash <<'EOF'`).
+strip_heredocs() {
+  printf '%s' "$1" | awk -v q="'" '
+    {
+      n = split($0, L, /\\n/)
+      out = ""; delim = ""; dash = 0
+      re = "<<-?[ ]*(" q "[A-Za-z_][A-Za-z0-9_]*" q "|\\\\\"[A-Za-z_][A-Za-z0-9_]*\\\\\"|\\\\[A-Za-z_][A-Za-z0-9_]*)"
+      for (i = 1; i <= n; i++) {
+        line = L[i]
+        if (delim != "") {
+          t = line
+          if (dash) sub(/^(\\t)+/, "", t)
+          if (t == delim) { delim = ""; out = out (i > 1 ? "\\n" : "") line }
+          else out = out (i > 1 ? "\\n" : "") "Q"
+          continue
+        }
+        out = out (i > 1 ? "\\n" : "") line
+        if (match(line, re)) {
+          pre = substr(line, 1, RSTART - 1); tok = substr(line, RSTART, RLENGTH)
+          post = substr(line, RSTART + RLENGTH)
+          k = split(pre, P, /[;&|]/); seg = P[k]
+          if ((seg ~ /^[ (]*(cat|tee)([ ]|$)/ || seg ~ /\$\([ ]*cat[ ]*$/) && post !~ /[|]/ && post !~ /<</) {
+            dash = (tok ~ /^<<-/)
+            d = tok; sub(/^<<-?[ ]*/, "", d); gsub(q, "", d); gsub(/\\/, "", d); gsub(/"/, "", d)
+            delim = d
+          }
+        }
+      }
+      printf "%s", out
+    }'
+}
+cmd="$(strip_heredocs "$cmd")"
 # Sekwencje \n i \t z JSON-a traktuj jak separatory komend.
 cmd="$(printf '%s' "$cmd" | sed -E 's/\\n/ ; /g; s/\\t/ /g')"
 

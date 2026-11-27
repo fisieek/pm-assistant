@@ -89,7 +89,7 @@ Wspólne zasady leżą w `.claude/shared/`:
 
 | Skill | Do czego |
 | --- | --- |
-| `kickoff` | 5 pytań biznesowych (branża i rynek, model, użytkownik i problem, cel, zakres), parafraza, struktura projektu i profil produktu. Od tego zaczynasz. Działa też dla istniejącego projektu bez profilu. |
+| `kickoff` | 5 pytań biznesowych (branża i rynek, model, użytkownik i problem, cel, zakres) — tylko o to, czego nie ma w dostarczonych materiałach — parafraza, struktura projektu i profil produktu. Dokumenty, na które materiały dają podstawę (persony, SWOT, konkurencja, model biznesowy, PRD…), powstają od razu jako wersje wstępne ze źródłami. Od tego zaczynasz. Działa też dla istniejącego projektu bez profilu. |
 
 ### Discovery - warsztaty, badania, definiowanie produktu
 
