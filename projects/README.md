@@ -26,7 +26,7 @@ projects/<nazwa-projektu>/
 │   │   ├── podsumowanie-warsztatow.md   raport z warsztatów discovery (/pd-workshops)
 │   │   └── archive/        poprzednie wersje dokumentów po dużych przebudowach (opcjonalnie)
 │   ├── research/           analizy z datą: seo-audit-, seo-diagnoza-, analytics-, priorytety-YYYY-MM-DD.md, eksporty CSV
-│   ├── delivery/           wyceny, change requesty, statusy: estimate-, cr-NNN-, status-YYYY-MM-DD.md, jira-import-YYYY-MM-DD.csv
+│   ├── delivery/           oferta i budżet od zespołu, change requesty, statusy: cr-NNN-, status-YYYY-MM-DD.md, jira-import-YYYY-MM-DD.csv
 │   ├── design/             makiety, linki do Figmy, notatki z prototypów: prototype-<slug>.md
 │   └── meetings/           notatki i transkrypcje: YYYY-MM-DD-temat.md, YYYY-MM-DD-temat-transkrypcja.md
 ├── code/                   kod aplikacji, do wglądu i zrozumienia działania funkcjonalności (tylko odczyt)

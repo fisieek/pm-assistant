@@ -45,10 +45,10 @@ zaktualizowano: 2026-11-25
 | Pole | Kto korzysta | Po co |
 | --- | --- | --- |
 | `branza`, `rynki` | market-research, competitors, compliance-scan | zakres researchu i regulacji |
-| `model`, `kupujacy` | business-model, users, estimate | kto płaci, proces zakupowy, model przychodów |
+| `model`, `kupujacy` | business-model, users, change-request | kto płaci, proces zakupowy, model przychodów |
 | `uzytkownik_glowny`, `problem_glowny` | story-map, users, idi, challenge | perspektywa użytkownika |
 | `cel_biznesowy`, `north_star` | metrics, prioritize, roadmap, analytics | kotwica dla decyzji i pomiaru |
-| `etap` | kickoff (rekomendacje), roadmap, estimate, prioritize (kontekst — metodę RICE / ICE wybiera po dostępnych danych) | ile mamy danych i pewności |
+| `etap` | kickoff (rekomendacje), roadmap, prioritize (kontekst — metodę RICE / ICE wybiera po dostępnych danych) | ile mamy danych i pewności |
 | `strona_publiczna`, `url`, `jezyki` | seo-audit, user-stories, story-map | czy stosować zasady SEO, hreflang |
 | `backlog` | backlog-sync, user-stories, status-report | gdzie trafiają historyjki |
 | `dokumentacja` | docs-sync, prd, meeting-transcript-summary | gdzie publikujemy dokumentację biznesową |

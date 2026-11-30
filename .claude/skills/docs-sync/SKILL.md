@@ -54,7 +54,7 @@ Dopasuj do struktury, która już istnieje w przestrzeni klienta — nie przebud
    - pomiń frontmatter YAML (w Confluence profil jako tabela na stronie „Kontekst”);
    - linki między plikami → linki między stronami;
    - diagramy Mermaid → zostaw jako blok kodu albo opisz tabelą (zależnie od możliwości narzędzia);
-   - nie publikuj: transkrypcji, notatek przygotowawczych (`*-przygotowanie.md`), `code/`, surowych eksportów z `research/`, wewnętrznych narzutów i buforów z wycen — chyba że użytkownik wprost o to poprosi.
+   - nie publikuj: transkrypcji, notatek przygotowawczych (`*-przygotowanie.md`), `code/`, surowych eksportów z `research/`, wewnętrznych kalkulacji budżetu — chyba że użytkownik wprost o to poprosi.
 4. **Podgląd:** lista stron do utworzenia / aktualizacji, w jakim miejscu, z krótkim opisem zmian.
 5. **Zapis dopiero po wyraźnym „tak”.**
 6. Zaktualizuj `docs-sync.md` (ID, wersja, data) i podaj linki do stron.

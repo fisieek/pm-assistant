@@ -21,7 +21,7 @@ Konwencje plików, wersjonowania i zgody → `.claude/shared/docs-conventions.md
 2. Przyjmij materiał: wklejony tekst, plik, link, eksport. Zapisz, skąd jest i z jakiego dnia.
 3. Przeczytaj profil (`context.md`) i zrób inwentaryzację `context/`:
    - `docs/` — wszystkie istniejące pliki (to one są celem aktualizacji);
-   - `delivery/` — aktualna wycena, otwarte CR-y, ostatni status;
+   - `delivery/` — aktualny budżet / oferta, otwarte CR-y, ostatni status;
    - `research/`, `meetings/`, `design/` — jako kontekst.
 4. Jest kod w `code/` i materiał dotyczy implementacji → sprawdź stan w kodzie (tylko odczyt).
 
@@ -36,7 +36,7 @@ Dla każdego faktu sprawdź, których plików dotyczy. Typowe powiązania:
 | Nowa informacja | Pliki do sprawdzenia |
 |---|---|
 | Decyzja klienta / zespołu | `decisions.md`, `prd.md`, `roadmap.md`, `story-map-*.md`, `raid.md` |
-| Zmiana zakresu | `prd.md` (+ „Poza zakresem”), `story-map-*.md`, `roadmap.md` → **CR** (`change-request`), wycena do weryfikacji |
+| Zmiana zakresu | `prd.md` (+ „Poza zakresem”), `story-map-*.md`, `roadmap.md` → **CR** (`change-request`), budżet do weryfikacji z zespołem |
 | Nowe ryzyko, problem, zależność, założenie | `raid.md` |
 | Użytkownik, rola, ból, potrzeba | `users.md`, `context.md` (`uzytkownik_glowny`, `problem_glowny`) |
 | Rynek, kraj, język | profil (`rynki`, `jezyki`, `regulacje`), `market.md`, `compliance.md`, `competitors.md` |
@@ -74,7 +74,7 @@ Pokaż plan w tym formacie i poczekaj na decyzję:
 - [plik/sekcja] mówi X, nowy materiał mówi Y. Który stan obowiązuje?
 
 ### Do weryfikacji, bez edycji
-- `delivery/estimate-….md` — wycena oparta na starym zakresie; proponuję `estimate` lub `change-request`
+- `delivery/…` — budżet / oferta oparte na starym zakresie; proponuję `change-request` i weryfikację z zespołem
 - `research/…` — analiza z datą, nie edytuję; ewentualnie nowa analiza
 
 ### Bez zmian
@@ -109,4 +109,4 @@ Jeśli materiał nie jest jeszcze w projekcie, zaproponuj jego zapis:
 ## Na koniec
 
 - Podsumuj: zmienione pliki (lista z linkami), pozycje odrzucone, otwarte sprzeczności, rzeczy do weryfikacji.
-- Zaproponuj kolejne kroki tylko, gdy wynikają ze zmian: `change-request`, `estimate`, `prioritize`, `roadmap`, `docs-sync` (publikacja w Confluence / Notion), `backlog-sync` (aktualizacja ticketów) — zawsze po podglądzie i zgodzie.
+- Zaproponuj kolejne kroki tylko, gdy wynikają ze zmian: `change-request`, `prioritize`, `roadmap`, `docs-sync` (publikacja w Confluence / Notion), `backlog-sync` (aktualizacja ticketów) — zawsze po podglądzie i zgodzie.

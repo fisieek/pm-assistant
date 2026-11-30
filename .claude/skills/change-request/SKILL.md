@@ -1,6 +1,6 @@
 ---
 name: change-request
-description: Ocena prośby klienta o zmianę zakresu — CR czy doprecyzowanie, wartość, wpływ na zakres, czas i budżet, opcje, rekomendacja, draft odpowiedzi. Użyj, gdy klient prosi o „jeszcze jedną rzecz” lub zmienia wymagania w trakcie fazy.
+description: Ocena prośby klienta o zmianę zakresu — CR czy doprecyzowanie, wartość, wpływ na zakres, wstępny rozmiar do potwierdzenia z zespołem, opcje, rekomendacja, draft odpowiedzi. Użyj, gdy klient prosi o „jeszcze jedną rzecz” lub zmienia wymagania w trakcie fazy.
 ---
 
 # Change request
@@ -11,7 +11,7 @@ Każda zmiana zakresu przechodzi **tę samą, przejrzystą ścieżkę**: klasyfi
 
 ## Zanim zaczniesz
 
-1. Przeczytaj profil, `prd.md` (szczególnie „Poza zakresem”), `story-map-*.md`, `roadmap.md`, `decisions.md`, `raid.md`, aktualną wycenę z `context/delivery/`, istniejące `cr-*.md`.
+1. Przeczytaj profil, `prd.md` (szczególnie „Poza zakresem”), `story-map-*.md`, `roadmap.md`, `decisions.md`, `raid.md`, aktualny budżet i harmonogram (oferta / umowa w `context/delivery/`, jeśli są), istniejące `cr-*.md`.
 2. Źródło prośby: wiadomość, mail, transkrypcja — zapisz, kto i kiedy poprosił.
 3. Jest kod → sprawdź, czy coś z prośby już istnieje.
 
@@ -25,11 +25,13 @@ Każda zmiana zakresu przechodzi **tę samą, przejrzystą ścieżkę**: klasyfi
 2. **Wartość** — który cel lub metrykę wspiera (`metrics.md`), dla której persony, jak pilne i dlaczego.
 3. **Wpływ:**
    - zakres — które historyjki dochodzą lub się zmieniają;
-   - czas i budżet — zakres osobodni metodą ze skilla `estimate` (trzypunktowo, z niepewnością);
+   - rozmiar — **wstępny**: S / M / L albo widełki osobodni (od–do), z wypisanymi założeniami i tym, co najbardziej zwiększa niepewność. Zawsze oznacz jako **„do potwierdzenia z Tech Leadem / zespołem”** — asystent nie wycenia za zespół. Jeśli zespół już podał wycenę tej zmiany, użyj jej;
+   - budżet — jeśli znamy stawkę lub budżet z oferty, przelicz widełki na kwotę; jeśli nie — zostaw `TBD`;
+   - pytania do zespołu — 2-3 pytania, które najbardziej zawężą szacunek (np. czy da się użyć istniejącego komponentu, jaka integracja jest potrzebna);
    - harmonogram — co się przesunie, jeśli termin jest stały;
    - ryzyka i zależności — także compliance i SEO (`.claude/shared/seo-principles.md`, jeśli dotyczy publicznych stron).
 4. **Opcje:**
-   - **A. Przyjąć teraz** — koszt i przesunięcie terminu;
+   - **A. Przyjąć teraz** — wstępny koszt i przesunięcie terminu;
    - **B. Zamiana** — przyjąć w zamian za coś o podobnym rozmiarze (wskaż konkretnie co);
    - **C. Następna faza** — dopisać do roadmapy (Next / Later);
    - **D. Odrzucić** — z uzasadnieniem i ewentualną alternatywą.
@@ -47,7 +49,9 @@ Numeracja kolejna (sprawdź istniejące `cr-*.md`; pierwszy = `cr-001`).
 ## Prośba (parafraza)
 ## Klasyfikacja i dowód
 ## Wartość
-## Wpływ (zakres / czas / budżet / ryzyka)
+## Wpływ (zakres / rozmiar wstępny / budżet / ryzyka)
+Rozmiar: … — do potwierdzenia z zespołem · Założenia: …
+## Pytania do zespołu
 ## Opcje
 ## Rekomendacja
 ## Draft wiadomości do klienta
@@ -61,4 +65,4 @@ Gdy użytkownik poda decyzję:
 - **pokaż listę zmian** w dokumentach żywych i zapisz je dopiero po wyraźnym „tak” (`.claude/shared/docs-conventions.md`):
   - wpis do `decisions.md` (format `DEC-NN` z konwencji);
   - nowe ryzyka / zależności → `raid.md`;
-- wskaż dokumenty do aktualizacji (PRD, story map, roadmapa, wycena) i zaproponuj odpowiednie skille (`project-update`, `estimate`, `roadmap`).
+- wskaż dokumenty do aktualizacji (PRD, story map, roadmapa, budżet) i zaproponuj odpowiednie skille (`project-update`, `roadmap`); potwierdzenie rozmiaru i budżetu — z zespołem.

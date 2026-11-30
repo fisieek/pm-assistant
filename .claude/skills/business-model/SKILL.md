@@ -1,13 +1,13 @@
 ---
 name: business-model
-description: Dialog o modelu biznesowym — warianty monetyzacji, Lean Canvas, pricing, unit economics (ARPU, CAC, churn, LTV, payback) z jawnymi założeniami, hipotezy do walidacji. Nie wybiera za użytkownika. Użyj, gdy monetyzacja jest nieustalona lub trzeba policzyć opłacalność.
+description: Dialog o modelu biznesowym — warianty monetyzacji, Lean Canvas, pricing, hipotezy do walidacji. Nie wybiera za użytkownika. Użyj, gdy monetyzacja jest nieustalona lub trzeba porównać sposoby zarabiania.
 ---
 
 # Model biznesowy
 
 ## Cel
 
-Pomóc użytkownikowi **świadomie wybrać i opisać sposób zarabiania**, zobaczyć, przy jakich liczbach model się spina, i wiedzieć, które założenia trzeba sprawdzić najpierw. Asystent przygotowuje warianty i liczby — **decyzja należy do użytkownika i klienta**.
+Pomóc użytkownikowi **świadomie wybrać i opisać sposób zarabiania** i wiedzieć, które założenia trzeba sprawdzić najpierw. Asystent przygotowuje warianty — **decyzja należy do użytkownika i klienta**.
 
 ## Zanim zaczniesz
 
@@ -43,18 +43,7 @@ Problem · Segmenty klientów · Unikalna propozycja wartości · Rozwiązanie �
 - Szkic planów (np. Free / Pro / Business) z różnicami.
 - Kotwice z cenników konkurencji (z datą sprawdzenia).
 
-### 5. Unit economics
-Tabela założeń (każde oznaczone `fakt` / `szacunek` / `hipoteza`), potem wyliczenia:
-
-- ARPU (miesięcznie), marża brutto %
-- CAC (koszt pozyskania klienta), churn miesięczny %
-- **LTV = ARPU × marża / churn**
-- **Payback CAC (mies.) = CAC / (ARPU × marża)**
-- Break-even: liczba płacących klientów pokrywająca koszty stałe
-
-Dodaj **analizę wrażliwości**: przy jakim churnie / CAC model przestaje się spinać. Nie wymyślaj kosztów firmy klienta — jeśli ich nie ma, zostaw `TBD` i policz tylko to, co się da.
-
-### 6. Hipotezy do walidacji
+### 5. Hipotezy do walidacji
 3-5 najbardziej ryzykownych założeń, każde z proponowanym sposobem sprawdzenia (IDI, landing z cennikiem, rozmowy sprzedażowe, test cenowy) i kryterium sukcesu.
 
 ## Struktura dokumentu `context/docs/business-model.md`
@@ -68,8 +57,7 @@ Dodaj **analizę wrażliwości**: przy jakim churnie / CAC model przestaje się 
 ## 2. Wybrany model i uzasadnienie
 ## 3. Lean Canvas
 ## 4. Pricing
-## 5. Unit economics (założenia, wyliczenia, wrażliwość)
-## 6. Hipotezy do walidacji
+## 5. Hipotezy do walidacji
 ## Źródła
 ```
 

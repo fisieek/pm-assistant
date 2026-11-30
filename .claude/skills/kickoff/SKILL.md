@@ -76,7 +76,7 @@ projects/<nazwa-projektu>/
 │   │   ├── raid.md         ryzyka, założenia, problemy, zależności
 │   │   └── decisions.md    log decyzji
 │   ├── research/           analizy z datą: seo-audit-, analytics-, priorytety-YYYY-MM-DD.md
-│   ├── delivery/           wyceny, change requesty, statusy: estimate-, cr-NNN-, status-YYYY-MM-DD.md
+│   ├── delivery/           oferta i budżet od zespołu, change requesty, statusy: cr-NNN-, status-YYYY-MM-DD.md
 │   ├── design/             makiety, linki do Figmy
 │   └── meetings/           notatki: YYYY-MM-DD-temat.md, transkrypcje: YYYY-MM-DD-temat-transkrypcja.md
 └── code/
@@ -126,7 +126,7 @@ Zasada: **plik, na który materiały dają podstawę, powstaje z treścią**. Ki
 | `swot.md` | `swot-analysis` | przewagi, słabe strony, konkurencję, trendy lub ryzyka rynkowe — wystarczą dwie ćwiartki | szanse i zagrożenia bez `market.md` / `competitors.md` → dopisz, że opierają się na deklaracjach z materiałów. Pusta ćwiartka → `TBD`. „Wnioski” tylko, jeśli wynikają wprost z punktów |
 | `competitors.md` | `competitors` | nazwy konkurentów, ich ceny, modele, wyróżniki | dane z materiałów = deklaracje klienta, niezweryfikowane — oznacz to; weryfikacja → `/competitors` |
 | `market.md` | `market-research` | liczby o rynku (wielkość, sezonowość, trendy) | tylko liczby ze źródłem podanym w materiałach; pewność wg `.claude/shared/research.md`; liczba bez źródła → `TBD` |
-| `business-model.md` | `business-model` | cennik, model przychodu, koszty, unit economics | przelicz tylko to, co wynika z podanych liczb; brakujące koszty → `TBD` |
+| `business-model.md` | `business-model` | cennik, model przychodu, koszty | przelicz tylko to, co wynika z podanych liczb; brakujące koszty → `TBD` |
 | `metrics.md` | `metrics` | cel liczbowy, North Star, KPI, sposób pomiaru | baseline i cel bez danych → `TBD` |
 | `roadmap.md` | `roadmap` | plan prac, kolejność, kamienie milowe, terminy | rozłóż na Now / Next / Later tylko to, co materiał umieszcza w czasie |
 | `prd.md` | `prd` | opis zakresu bieżącej wersji: funkcje, użytkownicy, cel | stan implementacji z kodu tylko wtedy, gdy kod jest dostępny; luki → `TBD` |
@@ -153,7 +153,7 @@ Na podstawie profilu wskaż 2-4 skille, od których warto zacząć, z jednym zda
 | branża regulowana lub rynek spoza UE | `compliance-scan` |
 | `strona_publiczna: tak` i istniejąca strona | `seo-audit` |
 | materiały z warsztatów do uporządkowania | `pd-workshops`, potem `users`, `prd` |
-| klient czeka na ofertę / wycenę | `story-map`, potem `estimate` |
+| klient czeka na ofertę / wycenę | `story-map` (zakres jako podstawa wyceny przez zespół) |
 | dokument wypełniony wstępnie z deklaracji (np. `competitors.md`, `swot.md`) | jego skill-właściciel — weryfikacja źródeł i uzupełnienie luk |
 
 ## Struktura odpowiedzi

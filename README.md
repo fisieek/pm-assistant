@@ -67,7 +67,7 @@ lub po prostu opisz swój problem - skille ładują się same, gdy pasują do te
 
 Skille w folderze `.claude/skills/` pozwalają na szybkie wykonywanie powtarzalnych zadań według instrukcji zapisanych w plikach `SKILL.md`. Każdy skill jest jednocześnie komendą `/nazwa`. Przygotowałem te, które są mi szczególnie przydatne w pracy produktowca/PM w software housie. 
 
-**Uwaga: skille możesz dopasować do siebie i swojego modelu pracy.** Miejsca do zmiany są oznaczone ✏️ (np. narzuty i bufory w `estimate`).
+**Uwaga: skille możesz dopasować do siebie i swojego modelu pracy.** Miejsca do zmiany w `AGENTS.md` są oznaczone ✏️.
 Co więcej lista skilli nie jest ostateczna - jeśli czegoś Ci brakuje, utwórz nowy lub poproś Claude o przygotowanie bazując na Twojej potrzebie i celu, który chcesz osiągnąć. 
 
 ### Jak to jest poukładane
@@ -97,14 +97,14 @@ Wspólne zasady leżą w `.claude/shared/`:
 | --- | --- |
 | `pd-workshops` | Porządkuje materiały z warsztatów discovery w raport według 9-punktowego szablonu (cel biznesowy, wizja, użytkownicy, konkurencja, monetyzacja, ograniczenia, zakres, MVP, wersja docelowa). |
 | `users` | 3-5 person użytkowników na podstawie warsztatów i rozmów: bóle, potrzeby, jobs to be done, korzyści. |
-| `idi` | Scenariusz wywiadów pogłębionych (IDI) z użytkownikami, z pytaniami niesugerującymi odpowiedzi. |
+| `idi` | Wywiady pogłębione (IDI): cel badania, dobór rozmówców, scenariusz w tabeli z pytaniami niesugerującymi odpowiedzi, wskazówki dla prowadzącego i szablon notatek do analizy. |
 | `market-research` | Analiza rynku: TAM/SAM/SOM, trendy, regulacje i bariery wejścia per rynek, implikacje dla produktu. Każda liczba ze źródłem. |
 | `competitors` | Analiza konkurencji: profile, macierz funkcji, cenniki, głos użytkowników z recenzji, białe plamy. |
-| `business-model` | Dialog o modelu biznesowym: warianty monetyzacji, Lean Canvas, pricing, unit economics, hipotezy do walidacji. |
+| `business-model` | Dialog o modelu biznesowym: warianty monetyzacji, Lean Canvas, pricing, hipotezy do walidacji. |
 | `compliance-scan` | Regulacje branża × rynek (RODO, EAA, AI Act, DORA, COPPA, PDPL…) → wymagania niefunkcjonalne i pytania do prawnika. To nie porada prawna. |
 | `swot-analysis` | Analiza SWOT produktu na podstawie dokumentacji, rynku, konkurencji i kodu, z wnioskami. |
 | `prd` | PRD na podstawie materiałów z `docs/` i kodu. Braki oznacza jako TBD, nie wymyśla. |
-| `challenge` | Sparing partner: 5 pytań podważających pomysł lub wymaganie, bez pytań o rzeczy już ustalone w dokumentacji. |
+| `challenge` | Sparing partner: rozmowa podważająca pomysł lub decyzję (pre-mortem, „co musiałoby być prawdą”, kontrargument, koszt alternatywny, odwracalność), pytania po jednym, bez pytań o rzeczy już ustalone. Na koniec werdykt: pewność, najsłabsze założenie, najtańszy test. |
 
 ### Planowanie - metryki, zakres, priorytety
 
@@ -114,7 +114,6 @@ Wspólne zasady leżą w `.claude/shared/`:
 | `story-map` | Duża paczka zmian → mapa ścieżki użytkownika pocięta na release'y (walking skeleton, MVP, R2); historyjki przez `user-stories`. |
 | `prioritize` | RICE albo ICE — metodę dobiera do danych, które masz. Ranking, uzasadnienie, analiza wrażliwości. |
 | `roadmap` | Roadmapa Now / Next / Later oparta o outcomes (lub kwartały), z sekcją „Nie robimy” i widokiem dla klienta. |
-| `estimate` | Wstępna wycena: WBS, estymacja trzypunktowa per rola, narzuty, bufor ryzyka, warianty, wersja dla klienta. |
 
 ### Delivery - backlog, spotkania, iteracje
 
@@ -122,7 +121,7 @@ Wspólne zasady leżą w `.claude/shared/`:
 | --- | --- |
 | `user-stories` | User stories z kryteriami akceptacji (także SEO i compliance), z uwzględnieniem kontekstu projektu i stanu kodu. |
 | `backlog-sync` | Jira (lub inne narzędzie z profilu): pobieranie backlogu i sprintu, dodawanie i edycja storek. Zapis po podglądzie i Twojej zgodzie. |
-| `change-request` | Ocena prośby klienta o zmianę zakresu: wpływ na zakres, czas, budżet, opcje, rekomendacja, draft odpowiedzi. |
+| `change-request` | Ocena prośby klienta o zmianę zakresu: wpływ na zakres, wstępny rozmiar do potwierdzenia z zespołem, opcje, rekomendacja, draft odpowiedzi. |
 | `meeting-transcript-summary` | Transkrypcja spotkania → notatka do udostępnienia klientowi i zespołowi, z action pointami, decyzjami i ryzykami. |
 | `sprint-review` | Lista funkcjonalności ze sprintu → notatka na sprint review: co dowieziono, jaką wartość, co zostało. |
 | `status-report` | Raport statusowy RAG dla klienta lub zespołu + prowadzenie RAID logu (ryzyka, założenia, problemy, zależności). |
@@ -133,8 +132,7 @@ Wspólne zasady leżą w `.claude/shared/`:
 
 | Skill | Do czego |
 | --- | --- |
-| `prototype` | Prototyp aplikacji, modułu lub funkcji (także z ticketa w Jirze): wywiad, analiza kodu i komponentów, plan do akceptacji, implementacja w odizolowanej lokalnej kopii repo na gałęzi `prototype/*`. Commit i merge w kopii tylko na Twoją wyraźną prośbę, push do GitHuba wyłączony. |
-| `prototype-review` | Obowiązkowy, niezależny review prototypu przez osobnego agenta (`.claude/agents/code-reviewer.md`, tylko odczyt): bezpieczeństwo, izolacja, poprawność, reużycie komponentów. Ręcznie: `/prototype-review projects/<p>/prototypes/<slug> <baza>`. |
+| `prototype` | Prototyp aplikacji, modułu lub funkcji (także z ticketa w Jirze): wywiad, analiza kodu i komponentów, plan do akceptacji, implementacja w odizolowanej lokalnej kopii repo na gałęzi `prototype/*`. Na koniec kontrola izolacji i obowiązkowy code review wbudowaną komendą `/code-review`. Commit i merge w kopii tylko na Twoją wyraźną prośbę, push do GitHuba wyłączony. |
 
 ### Pomiar - zachowania użytkowników i widoczność
 

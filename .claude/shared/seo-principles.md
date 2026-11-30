@@ -2,7 +2,7 @@
 
 Stosuj zawsze, gdy praca dotyczy **publicznych, indeksowanych stron** (`strona_publiczna: tak` w profilu): nowa podstrona, zmiana URL-i, redesign, migracja, nowy język, landing, blog. Cel: SEO wbudowane w wymagania od początku, a nie łatane po audycie.
 
-Korzystają: `user-stories`, `story-map`, `prd`, `estimate`, `change-request`, `roadmap`. Audyt istniejącej strony, diagnoza spadku ruchu i plan SEO dla nowej strony → `seo-audit`.
+Korzystają: `user-stories`, `story-map`, `prd`, `change-request`, `roadmap`. Audyt istniejącej strony, diagnoza spadku ruchu i plan SEO dla nowej strony → `seo-audit`.
 
 ## 0. Kolejność prac
 

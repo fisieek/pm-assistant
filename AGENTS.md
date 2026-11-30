@@ -47,7 +47,7 @@ Foldery code/ = wyłącznie odczyt + analiza.
 
 Granice zabezpieczeń: w trybach z automatycznym zatwierdzaniem (np. bypass permissions) okno zgody może się nie pojawić — wtedy chroni tylko zasada „na wyraźną prośbę”; blokady twarde działają zawsze. Zabezpieczenia nie obejmują procesów uruchamianych przez skrypty projektu (np. `postinstall` w npm) ani ścieżek budowanych dynamicznie w czasie wykonania; działają tylko w Claude Code (inne narzędzia czytają ten plik jako instrukcję). Pliki leżące bezpośrednio w `code/` (poza podfolderem repo) nie są chronione przed narzędziami Edit / Write — hook pilnuje tylko komend Bash. Dlatego repo klonujemy zawsze do `code/<nazwa-repo>/`. Zasada obowiązuje niezależnie od tego, czy narzędzie ją respektuje.
 
-**Jedyny wyjątek: skill `prototype`.** Pisze kod wyłącznie w osobnej, lokalnej kopii repozytorium (`projects/*/prototypes/<slug>/`), na gałęzi `prototype/*`, z wyłączonym push. Nigdy w `code/`. Commit na gałęzi `prototype/*` i merge w obrębie kopii — tylko na wyraźną prośbę użytkownika (jak wyżej). Każdy prototyp przechodzi review przez osobnego agenta (`code-reviewer`, skill `prototype-review`). Wypuszczenie prototypu do repo klienta robi człowiek, po wyraźnej decyzji.
+**Jedyny wyjątek: skill `prototype`.** Pisze kod wyłącznie w osobnej, lokalnej kopii repozytorium (`projects/*/prototypes/<slug>/`), na gałęzi `prototype/*`, z wyłączonym push. Nigdy w `code/`. Commit na gałęzi `prototype/*` i merge w obrębie kopii — tylko na wyraźną prośbę użytkownika (jak wyżej). Każdy prototyp przechodzi kontrolę izolacji i code review wbudowaną komendą Claude Code `/code-review`. Wypuszczenie prototypu do repo klienta robi człowiek, po wyraźnej decyzji.
 
 ---
 
@@ -79,7 +79,7 @@ projects/<nazwa>/
 ├── context/
 │   ├── docs/      dokumenty żywe: context (z profilem), PRD, roadmapa, persony, rynek, konkurencja, metryki, RAID, decyzje…
 │   ├── research/  analizy z datą: audyty SEO, analityka, priorytety
-│   ├── delivery/  wyceny, change requesty, raporty statusowe
+│   ├── delivery/  oferta i budżet, change requesty, raporty statusowe
 │   ├── design/    makiety, linki do Figmy
 │   └── meetings/  notatki ze spotkań (YYYY-MM-DD-temat.md) i transkrypcje (…-transkrypcja.md)
 ├── code/          kod produktu w podfolderze code/<repo>/ (gitignored, tylko do odczytu)

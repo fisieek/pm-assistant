@@ -45,10 +45,10 @@ Format tabel → skill `status-report`. ID: `R-01` ryzyka · `A-01` założenia 
 | Przygotowanie do sprint review | `meetings/YYYY-MM-DD-sprint-review-przygotowanie.md` (wewnętrzne, nie publikować) |
 | Audyt / diagnoza SEO | `research/seo-audit-YYYY-MM-DD.md`, `research/seo-diagnoza-YYYY-MM-DD.md` |
 | Analityka, priorytety | `research/analytics-YYYY-MM-DD-<temat>.md`, `research/priorytety-YYYY-MM-DD.md` |
-| Wycena, CR, status | `delivery/estimate-YYYY-MM-DD-<temat>.md`, `delivery/cr-NNN-<temat>.md`, `delivery/status-YYYY-MM-DD.md` |
+| CR, status | `delivery/cr-NNN-<temat>.md`, `delivery/status-YYYY-MM-DD.md` |
 | Import do Jiry (bez integracji) | `delivery/jira-import-YYYY-MM-DD.csv` |
 | Notatka z prototypu | `design/prototype-<slug>.md` |
-| Scenariusz wywiadów IDI | `docs/idi-<obszar>.md` (skill `idi`) |
+| Scenariusz wywiadów IDI / wnioski | `docs/idi-<obszar>.md`, `research/idi-<obszar>-wnioski-YYYY-MM-DD.md` (skill `idi`) |
 | Mapa synchronizacji z Confluence / Notion | `docs/docs-sync.md` (skill `docs-sync`) |
 
 Daty zawsze `YYYY-MM-DD`. Nigdy nie nadpisuj transkrypcji.

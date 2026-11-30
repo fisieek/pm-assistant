@@ -33,7 +33,7 @@ Elementy **poza punktacją** (wypisz osobno, nie licz): obowiązki prawne i comp
 - **Reach** — ilu użytkowników dotknie w ustalonym okresie (ten sam okres dla wszystkich, np. kwartał). Źródło: `analytics`, liczba kont, ruch. Szacunek oznacz.
 - **Impact** — wpływ na North Star / metrykę z `metrics.md`: `3` ogromny · `2` duży · `1` średni · `0.5` mały · `0.25` minimalny.
 - **Confidence** — `100%` dane z produkcji / test · `80%` badania użytkowników lub mocne dane rynkowe · `50%` opinia eksperta / klienta · `20%` przeczucie.
-- **Effort** — osobotygodnie całego zespołu (dev + QA + design). Źródło: zespół lub `estimate` — wyceny są w osobodniach, więc przelicz: **osobotygodnie = osobodni / 5**.
+- **Effort** — osobotygodnie całego zespołu (dev + QA + design). Źródło: zespół (Tech Lead); jeśli zespół podaje osobodni, przelicz: **osobotygodnie = osobodni / 5**.
 
 ## 3. ICE
 

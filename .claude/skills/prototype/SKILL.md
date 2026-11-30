@@ -1,6 +1,6 @@
 ---
 name: prototype
-description: Prototyp aplikacji, modułu lub funkcji (także z ticketa w Jirze) — wywiad, analiza kodu, plan do akceptacji, implementacja w lokalnej kopii repo na gałęzi prototype/*, obowiązkowe review przez osobnego agenta. Jedyny skill piszący kod; commit tylko na prośbę, bez pusha.
+description: Prototyp aplikacji, modułu lub funkcji (także z ticketa w Jirze) — wywiad, analiza kodu, plan do akceptacji, implementacja w lokalnej kopii repo na gałęzi prototype/*, obowiązkowy code review (wbudowane /code-review). Jedyny skill piszący kod; commit tylko na prośbę, bez pusha.
 ---
 
 # Prototype
@@ -130,20 +130,32 @@ Brak kodu → `git init` w `projects/<p>/prototypes/<slug>/`, gałąź `prototyp
 - Uruchom prototyp lokalnie i przejdź kluczowe ścieżki (przeglądarka w aplikacji lub zrzuty ekranu). Sprawdź stany: puste, ładowanie, błąd.
 - Nie deklaruj „działa” bez sprawdzenia. Czego nie dało się sprawdzić — powiedz.
 
-## Krok 7. Code review — obowiązkowe, osobny agent
+## Krok 7. Kontrola izolacji i code review — obowiązkowe
 
-Prototyp **nie jest gotowy bez review**. Uruchom osobnego agenta (narzędzie Agent, typ `code-reviewer`) i przekaż mu:
-- ścieżkę kopii: `projects/<p>/prototypes/<slug>/`, gałąź i bazę (`<baza>` albo `brak` przy prototypie od zera);
-- informację, czy zmiany są niezacommitowane, czy częściowo w commitach na `prototype/*` — reviewer porównuje `git diff <baza>` (obejmuje commity i katalog roboczy) i zbiera nowe nieśledzone pliki przez `git ls-files --others --exclude-standard`;
-- zaakceptowany plan (lista plików, poza zakresem, zgody);
-- polecenie: „Przeprowadź review według `.claude/skills/prototype-review/SKILL.md`. Nie zmieniaj plików.”
+Prototyp **nie jest gotowy bez tych dwóch kroków**.
 
-Użytkownik może też uruchomić review sam: `/prototype-review projects/<p>/prototypes/<slug> <baza>`.
+**a) Kontrola izolacji (sam, tylko odczyt)** — przed review sprawdź i wpisz wynik do notatki:
+- `git branch --show-current` → `prototype/*`; kopia leży w `projects/*/prototypes/`, nie w `code/`;
+- `git remote -v` → push `origin` = `DISABLED`, brak remote'u z GitHubem;
+- `git diff --stat <baza>` + `git ls-files --others --exclude-standard` → zmienione i nowe pliki zgodne z planem (każdy plik spoza planu wypisz);
+- brak zmian w `.env*`, sekretach, CI/CD, migracjach, uwierzytelnianiu, płatnościach i zależnościach, chyba że plan je zatwierdził;
+- mocki zamiast produkcyjnych API i prawdziwych danych; widoczny znacznik „PROTOTYP”.
+
+Naruszenie któregoś punktu → popraw przed review.
+
+**b) Code review — wbudowana komenda Claude Code `/code-review`.** Uruchom ją (narzędzie Skill, `code-review`) na kopii prototypu, np.:
+
+```
+/code-review high projects/<p>/prototypes/<slug>
+```
+
+- **Bez** `--fix` i `--comment` — review tylko zgłasza uwagi, poprawki robisz jak w kroku 5, a nic nie trafia na GitHuba.
+- Poziomy `max` i `ultra` tylko na wyraźną prośbę użytkownika (są najdroższe).
+- Użytkownik może uruchomić review sam tą samą komendą.
 
 Po wyniku:
-- **Krytyczne** — popraw i uruchom review ponownie (maks. 3 rundy; potem zgłoś użytkownikowi, co zostało).
-- **Ważne** — popraw albo uzasadnij, dlaczego nie (np. prototyp do wyrzucenia); decyzję pokaż użytkownikowi.
-- **Drobne** — zapisz w notatce.
+- **błąd blokujący** (nie buduje się, psuje istniejące ekrany, wyciek sekretu, podatność) — popraw i uruchom review ponownie (maks. 3 rundy; potem zgłoś użytkownikowi, co zostało);
+- **pozostałe uwagi** — popraw albo uzasadnij, dlaczego nie (np. prototyp do wyrzucenia); decyzję pokaż użytkownikowi i zapisz w notatce.
 
 Nie pomijaj review, nawet gdy użytkownik się spieszy — wtedy uruchom je od razu, a poprawki zostaw do decyzji.
 
@@ -161,17 +173,17 @@ Nie pomijaj review, nawet gdy użytkownik się spieszy — wtedy uruchom je od r
 - Ścieżka w aplikacji: …
 ## Wykorzystane komponenty i zmienione pliki
 ## Sprawdzenie (build / lint / testy / ścieżki)
-## Code review
-Werdykt: … · Rundy: … · Otwarte uwagi: …
+## Izolacja i code review
+Kontrola izolacji: OK / uwagi · `/code-review`: rund … · Otwarte uwagi: …
 ## Hipotezy do sprawdzenia / pytania do testów
 ## Ryzyka i wnioski dla pełnej implementacji
-(co trzeba zrobić inaczej w wersji produkcyjnej, wpływ na estymację)
+(co trzeba zrobić inaczej w wersji produkcyjnej, wpływ na rozmiar prac)
 ## Następne kroki
 ```
 
 ## Na koniec
 
-- Podsumuj na czacie: co powstało, gdzie, jak uruchomić, werdykt review, czego nie sprawdzono.
+- Podsumuj na czacie: co powstało, gdzie, jak uruchomić, wynik review, czego nie sprawdzono.
 - Przypomnij: zmiany są w lokalnej kopii (niezacommitowane, chyba że użytkownik poprosił o commit na `prototype/*`); push, przekazanie zespołowi i usunięcie kopii robi użytkownik.
 - Zaproponuj dalsze kroki: scenariusz testów z użytkownikami (`idi`), historyjki do pełnej wersji (`user-stories`), aktualizacja dokumentacji wnioskami (`project-update`), komentarz w tickecie (`backlog-sync`, po podglądzie).
 - Usunięcie kopii po zakończeniu — podaj ścieżkę; usuwa użytkownik.

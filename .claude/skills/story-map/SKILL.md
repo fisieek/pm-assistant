@@ -7,7 +7,7 @@ description: User story mapping — duży zakres, epik lub PRD → mapa ścieżk
 
 ## Cel
 
-Zamienić „dużą paczkę zmian” w **ścieżkę użytkownika**, na której widać całość, i pociąć ją na release'y, z których każdy dowozi działającą wartość od początku do końca. Mapa jest wejściem dla `user-stories`, `estimate`, `prioritize` i `roadmap`.
+Zamienić „dużą paczkę zmian” w **ścieżkę użytkownika**, na której widać całość, i pociąć ją na release'y, z których każdy dowozi działającą wartość od początku do końca. Mapa jest wejściem dla `user-stories`, `prioritize`, `roadmap` i wyceny przez zespół.
 
 ## Zanim zaczniesz
 
@@ -55,4 +55,4 @@ Jeśli projekt ma backlog w Jirze (`backlog` w profilu) → zaproponuj `backlog-
 
 ## Na koniec
 
-Podlinkuj mapę, podaj liczbę historyjek per release i zaproponuj: `user-stories` (jeśli jeszcze nie), `estimate` (wycena release'u), `prioritize`, `roadmap`.
+Podlinkuj mapę, podaj liczbę historyjek per release i zaproponuj: `user-stories` (jeśli jeszcze nie), `prioritize`, `roadmap`.

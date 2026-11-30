@@ -27,7 +27,7 @@ Wcześnie zobaczyć, **które regulacje prawdopodobnie dotyczą produktu i co z 
 2. **Mapa regulacji** — z `references/regulations.md` wybierz pozycje pasujące do branży, rynków i działań. **Zweryfikuj aktualny stan** każdej istotnej pozycji (wg `research.md`) — daty wejścia w życie, nowelizacje, transpozycje.
 3. **Ocena per regulacja:** dotyczy — `tak` / `prawdopodobnie` / `nie` / `do ustalenia` + jedno zdanie dlaczego.
 4. **Wymagania niefunkcjonalne (NFR)** — dla regulacji `tak` / `prawdopodobnie`: konkretne wymagania produktowe, np. eksport i usunięcie danych użytkownika, rejestr zgód, log audytowy, szyfrowanie, WCAG 2.1 AA, lokalizacja danych w regionie, weryfikacja wieku, silne uwierzytelnianie, retencja danych.
-5. **Wpływ na zakres i wycenę** — co dochodzi do WBS (`estimate`), co może zmienić model biznesowy (np. licencja potrzebna do obsługi płatności).
+5. **Wpływ na zakres i wycenę** — co dochodzi do zakresu prac (do wyceny przez zespół), co może zmienić model biznesowy (np. licencja potrzebna do obsługi płatności).
 6. **Pytania do prawnika / klienta** — konkretne, z kontekstem.
 7. **Ryzyka** — do zaproponowania w `raid.md`.
 
@@ -51,4 +51,4 @@ Wcześnie zobaczyć, **które regulacje prawdopodobnie dotyczą produktu i co z 
 
 ## Na koniec
 
-Zaproponuj: aktualizację pola `regulacje` w profilu (po akceptacji), przeniesienie NFR do sekcji 6 w `prd`, dopisanie ryzyk do `raid.md` oraz uwzględnienie NFR w `estimate`.
+Zaproponuj: aktualizację pola `regulacje` w profilu (po akceptacji), przeniesienie NFR do sekcji 6 w `prd`, dopisanie ryzyk do `raid.md` oraz przekazanie NFR zespołowi do wyceny.

@@ -19,7 +19,7 @@ Pokazać **kierunek produktu i kolejność problemów do rozwiązania** — tak,
 ## Zadanie
 
 1. **Tematy (outcomes)** — każdy element roadmapy to problem lub cel, nie funkcja: „Użytkownik w 10 minut widzi pierwszy budżet” zamiast „Import CSV”. Funkcje są w środku jako inicjatywy.
-2. **Każdy element:** outcome · metryka (z `metrics.md`) · inicjatywy · pewność (wysoka / średnia / niska) · zależności · rozmiar (S/M/L lub z `estimate`).
+2. **Każdy element:** outcome · metryka (z `metrics.md`) · inicjatywy · pewność (wysoka / średnia / niska) · zależności · rozmiar (S/M/L, od zespołu).
 3. **Kolumny:**
    - **Now** — w realizacji lub zobowiązane; szczegóły znane;
    - **Next** — zaplanowane, zakres do doprecyzowania;
@@ -50,4 +50,4 @@ Jeśli plik istnieje — **nie nadpisuj historii**. Pokaż listę zmian (co prze
 
 ## Na koniec
 
-Podsumuj, co się zmieniło względem poprzedniej wersji, i zaproponuj: `status-report` (komunikacja zmiany do klienta), `docs-sync` (publikacja w Confluence), `estimate` dla elementów „Next” bez rozmiaru.
+Podsumuj, co się zmieniło względem poprzedniej wersji, i zaproponuj: `status-report` (komunikacja zmiany do klienta), `docs-sync` (publikacja w Confluence), ustalenie rozmiaru z zespołem dla elementów „Next” bez rozmiaru.
